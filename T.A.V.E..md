@@ -9,12 +9,36 @@ The project was created using the "Visual Studio Code" development environment, 
 
 The main technical requirement of the project is to create a fully functional page where you can create an account and buy clothes. Main implemented technical tasks:
 
-* Registration with the input: Name, Email, Password, Comfirm Password
-* Login with the input: Email, Password
+* Registration: Name, Email, Password, Comfirm Password
+* Login: Email, Password
 * Password validation
-* 
+* Password reset link sent to email
+* Navigation bar: Women, Men, Children
 * Menu buttons: Home, Profile, Cart, Order status, Order history, Customer support, Log out
-* 
+* Product filtration based on the categories: Clothing type, Material, Brand, Color
+* Product sort by price: Lowest to highest, Highest to lowest
+* Product details: Photo, Name, Quantity, Description, Category, Price
+* Add to cart: Quantity
+* Cart: Product Image, Product title, Quantity, Subtotal, Decrease, Increase, Action, Total
+* Checkout: Name, Surname, City, Street Adress, Country, Coupon Code
+* Payment: Name, Credit Card Number, Expiration Month, Expiration Year
+* Tracking order status: Order ID
+* Order history
+* Customer service
+* Admin:
+     * Add Products: Product Title, Product Description, Product Price, Product Quantity, Product Category, Product Type, Product Brand, Product Color, Product Material, Product Image
+
+     * Show Products: Product title, Description, Price, Quantity, Category, Type, Brand, Color, Material, Product image, Edit, Delete
+
+     * Add color: Color Name, Delete
+     
+     * Add brand: Brand Name, Delete
+     
+     * Add material: Material Name, Delete
+
+     * Add type: Type Name, Delete
+    
+     * Orders: Order ID, User ID, Surname, Status, Edit, Delete
 
 # Testing
 
