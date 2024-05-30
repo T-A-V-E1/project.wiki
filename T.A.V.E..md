@@ -72,3 +72,8 @@ The main technical requirement of the project is to create a fully functional pa
 ![image](https://github.com/T-A-V-E1/project/assets/161657681/29d72790-8339-44bd-88e4-244d67d09abf)
 
 # User documentation
+This is how an admin can use the admin part of the website:
+https://scribehow.com/shared/Create_Admin_User_and_learn_admin_functionality___GJXSN1PRD-7z95osRSVvA
+
+This is how a user should use the website:
+https://scribehow.com/shared/Registering_shopping_and_contacting_support_on_a_website__rxBhJ0v4Qf-xx1pDRRRqdw
