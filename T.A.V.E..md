@@ -2,7 +2,7 @@
 The authors of the project are students of Kaunas University of Technology, Software Systems, IFF-2/3 group: Titas Talkevičius, Aisha Legha, Vytenis Ribikauskas, Einaras Sarvetauskis.
 
 # Project description
-T.A.V.E. is an online clothing store project created for University assignment. The project is a prototype representation of what would an online clothing store would look like if it were made by our team. As this is only a prototype project, all the data in the data base is assigned/created by a user that will run the project.
+T.A.V.E. is an online clothing store project created for a University assignment. The project is a prototype representation of what would an online clothing store would look like if it were made by our team. As this is only a prototype project, all the data in the data base is assigned/created by a user that will run the project.
 
 # Technical description
 The project was created using the "Visual Studio Code" development environment, PHP, HTML and CSS programming languages. "Jira" was used for project management and team work, and "Discord" for communication.
